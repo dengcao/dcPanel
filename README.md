@@ -8,7 +8,7 @@
 
 # dcPanel
 
-**Windows 一体化 Web 环境栈** —— PHP / Node.js / Go / Java / Python + Nginx + MySQL + MariaDB + Redis，
+dcPanel是一个Web服务器环境面板，**Windows 一体化 Web 环境栈** —— PHP / Node.js / Go / Java / Python + Nginx + MySQL + MariaDB + Redis，
 绿色免安装、**完全离线可用、无需登录任何账号**，带一个中英文双语可视化面板（Electron 原生窗口）。
 
 - 官方网站：<http://d.5300.cn/dcPanel>
