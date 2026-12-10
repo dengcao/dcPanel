@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "project": "dcPanel",
+    "version": "v1.0.0",
+    "homepage": "http://d.5300.cn/dcPanel",
+    "repository": [
+      "https://github.com/dengcao/dcPanel",
+      "https://gitee.com/dengzhenhua/dcPanel"
+    ],
+    "note": "JSON 不支持注释，项目信息见 _meta 字段。"
+  },
+  "name": "dcpanel",
+  "version": "1.0.0",
+  "description": "dcPanel —— Windows 一体化 Web 环境栈（PHP / Node / Go / Java / Python + Nginx + MySQL + MariaDB + Redis），离线可用、免登录、简体中文可视化面板。",
+  "main": "src/main/index.js",
+  "author": "dcPanel",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "fetch": "node build/fetch.js",
+    "fetch:lock": "node build/fetch.js --lock",
+    "verify": "node build/fetch.js --verify",
+    "start": "electron .",
+    "pack": "node build/pack.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.1"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "_meta": {
+    "project": "dcPanel",
+    "version": "v1.0.0",
+    "generatedBy": "build/fetch.js --lock"
+  },
+  "components": {
+    "php-5.6.40": {
+      "url": "https://windows.php.net/downloads/releases/archives/php-5.6.40-nts-Win32-VC11-x64.zip",
+      "sha256": "3d7668280fa4b16f70705539ba1e4ea17eef344c81e82881cbeca26fb7f181f1",
+      "size": 23032238
+    },
+    "php-7.0.33": {
+      "url": "https://windows.php.net/downloads/releases/archives/php-7.0.33-nts-Win32-VC14-x64.zip",
+      "sha256": "bba39bde5b0bd50efadc11e2716c7528669945f9d1397d707486e401e67e89fb",
+      "size": 24425705
+    },
+    "php-7.3.33": {
+      "url": "https://windows.php.net/downloads/releases/archives/php-7.3.33-nts-Win32-VC15-x64.zip",
+      "sha256": "5eaf3cad80e678623f222a42c99bcefcc60eea359d407fb51e805afdb3b13e5e",
+      "size": 25625477
+    },
+    "php-7.4.33": {
+      "url": "https://windows.php.net/downloads/releases/php-7.4.33-nts-Win32-vc15-x64.zip",
+      "sha256": "14ae3250d4447c8ccfc4c45a70d90adfbcd61e728d85f0be56a7ddf8f9c8aace",
+      "size": 26132214
+    },
+    "php-8.0.30": {
+      "url": "https://windows.php.net/downloads/releases/php-8.0.30-nts-Win32-vs16-x64.zip",
+      "sha256": "dfb70498ffa2c617f2f655a155564697e3c9cca41709938fd1a5997d1d5b0785",
+      "size": 26766957
+    },
+    "php-8.1.34": {
+      "url": "https://windows.php.net/downloads/releases/php-8.1.34-nts-Win32-vs16-x64.zip",
+      "sha256": "9cfe246cb144076c16f5913a3ef88a474c3dd7e60f0f0c8bb95faf68674016cc",
+      "size": 30822368
+    },
+    "php-8.2.36": {
+      "url": "https://windows.php.net/downloads/releases/php-8.2.36-nts-Win32-vs16-x64.zip",
+      "sha256": "0b541b7e9db3c55b9324f3f1f30f084a340657d1b57ca4f7a3acaca6b2e8a799",
+      "size": 33785611
+    },
+    "php-8.3.37": {
+      "url": "https://windows.php.net/downloads/releases/php-8.3.37-nts-Win32-vs16-x64.zip",
+      "sha256": "38808a798485e1c0938dfcce7e942131415fc6c7834f83a5a85a4c4edb5539d6",
+      "size": 34185054
+    },
+    "php-8.4.28": {
+      "url": "https://windows.php.net/downloads/releases/php-8.4.28-nts-Win32-vs17-x64.zip",
+      "sha256": "c1f9280588b7b6ad7b518969022f0b0175f106fab9d0639ad0e4ce7cd47ac1ed",
+      "size": 35384096
+    },
+    "php-8.5.13": {
+      "url": "https://windows.php.net/downloads/releases/php-8.5.13-nts-Win32-vs17-x64.zip",
+      "sha256": "4ae6c72bc0ca4f6b8f3e9b107874bae0135699f3aabe6c26a1f6103d040eea97",
+      "size": 36399949
+    },
+    "php-8.6.0": {
+      "url": "https://windows.php.net/downloads/releases/php-8.6.0-nts-Win32-vs18-x64.zip",
+      "sha256": "d4783fffe1f4ab072600daff1622a7a2df936957a787a338c59e3dbd4d846d98",
+      "size": 39660643
+    },
+    "nginx-1.30.8": {
+      "url": "https://nginx.org/download/nginx-1.30.8.zip",
+      "sha256": "ccd0c03ff665d4534e6595e455624ededc9eeb11a81a6a128920fcc928be1151",
+      "size": 2775867
+    },
+    "mysql-8.4.6": {
+      "url": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.6-winx64.zip",
+      "sha256": "b6c152f9f3aaa7294eb47db698e47974d37b261bf3cab4f90dc1243bb5ecd204",
+      "size": 260772595
+    },
+    "mariadb-13.2.1": {
+      "url": "https://archive.mariadb.org/mariadb-13.2.1/winx64-packages/mariadb-13.2.1-winx64.zip",
+      "sha256": "9848afd179d22a6c85a17e016da154862392cec34a7833c7380cc7f4e8c65ba6",
+      "size": 103106357
+    },
+    "redis-8.12.1": {
+      "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.1/Redis-8.12.1-Windows-x64-msys2.zip",
+      "sha256": "4483fe095a9c72f1f2cded83e219a35e24d54edd2b5e36b25474823b5ba92723",
+      "size": 16071001
+    },
+    "node-18.20.8": {
+      "url": "https://nodejs.org/dist/v18.20.8/node-v18.20.8-win-x64.zip",
+      "sha256": "1a1e40260a6facba83636e4cd0ba01eb5bd1386896824b36645afba44857384a",
+      "size": 28782590
+    },
+    "node-20.20.2": {
+      "url": "https://nodejs.org/dist/v20.20.2/node-v20.20.2-win-x64.zip",
+      "sha256": "dc3700fdd57a63eedb8fd7e3c7baaa32e6a740a1b904167ff4204bc68ed8bf77",
+      "size": 30283903
+    },
+    "node-22.23.5": {
+      "url": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-win-x64.zip",
+      "sha256": "4a191082e9706866830379d577d2cc8a50c776fcd9436a8d061b063ed0d9a0e3",
+      "size": 35630346
+    },
+    "node-24.23.0": {
+      "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip",
+      "sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
+      "size": 37837704
+    },
+    "node-26.14.0": {
+      "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip",
+      "sha256": "3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c",
+      "size": 41097160
+    },
+    "go-1.24.13": {
+      "url": "https://golang.google.cn/dl/go1.24.13.windows-amd64.zip",
+      "sha256": "40b16bc8f00540a2cb02dff4de72b73e966fdd8d65f95e33d8e4080b48a2459a",
+      "size": 87295983
+    },
+    "go-1.25.14": {
+      "url": "https://golang.google.cn/dl/go1.25.14.windows-amd64.zip",
+      "sha256": "119044a92b3987c341cd6aebb256676dd4780d292f7b4e72a3e9976677841697",
+      "size": 67591780
+    },
+    "go-1.26.11": {
+      "url": "https://golang.google.cn/dl/go1.26.11.windows-amd64.zip",
+      "sha256": "71ae086f0137e665f855a811cc119152b6a783e0bbc1b906e709f46d80141eb0",
+      "size": 75074581
+    },
+    "go-1.27.4": {
+      "url": "https://golang.google.cn/dl/go1.27.4.windows-amd64.zip",
+      "sha256": "178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e",
+      "size": 79077744
+    },
+    "java-17": {
+      "url": "https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse",
+      "sha256": "eafba0944f777abdc74d5aad16049c9b5a1275b6ce99e2939ba9f7f3e6f08c87",
+      "size": 191150540
+    },
+    "java-21": {
+      "url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jdk/hotspot/normal/eclipse",
+      "sha256": "bbebea1469996b276683c9299c227b294f85c847039c82633218186a4ad4fbf2",
+      "size": 205447663
+    },
+    "python-3.9.13": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.9.13/python.3.9.13.nupkg",
+      "sha256": "df29f99c9cf508eda80e878e2795c50ec94431db8d5396a5e455381af593daf4",
+      "size": 15830425
+    },
+    "python-3.10.11": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.10.11/python.3.10.11.nupkg",
+      "sha256": "7c6f99b160a36a7e09492dfcff2b0a3a60bb5229ca44cdcc3ecb32871a6144d0",
+      "size": 16283939
+    },
+    "python-3.11.9": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.11.9/python.3.11.9.nupkg",
+      "sha256": "9283876d58c017e0e846f95b490da3bca0fc0a6ee1134b2870677cfb7eec3c67",
+      "size": 17478009
+    },
+    "python-3.12.10": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg",
+      "sha256": "0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8",
+      "size": 14515433
+    },
+    "python-3.13.17": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg",
+      "sha256": "dce409744b088f94c6e37ba41f8100c384c27e029e843237364c602d30d475e5",
+      "size": 14826465
+    },
+    "python-3.14.10": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.14.10/python.3.14.10.nupkg",
+      "sha256": "f54ba67c9951c3d773ea47d2bb095150c037c399f0423a968bcda22809241784",
+      "size": 15589216
+    },
+    "python-3.15.2": {
+      "url": "https://api.nuget.org/v3-flatcontainer/python/3.15.2/python.3.15.2.nupkg",
+      "sha256": "294f5ed7ab97148fcbb57b8c06ba428f6d282c2bbaa266dbe3137284497998f0",
+      "size": 16672834
+    },
+    "composer": {
+      "url": "https://getcomposer.org/download/latest-stable/composer.phar",
+      "sha256": "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec",
+      "size": 3820169
+    },
+    "phpmyadmin-5.2.3": {
+      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+      "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+      "size": 16431330
+    },
+    "get-pip": {
+      "url": "https://bootstrap.pypa.io/get-pip.py",
+      "sha256": "356e0d0de21cdc348c3394084d90939b85e4246c4d14c76aee6ca4f46646ea98",
+      "size": 2397294
+    },
+    "java-8": {
+      "url": "https://api.adoptium.net/v3/binary/latest/8/ga/windows/x64/jdk/hotspot/normal/eclipse",
+      "sha256": "c26f8d03fdebd096851fd1affedf1bffea065073931caa898ea4af64d06e8a47",
+      "size": 106534452
+    },
+    "java-11": {
+      "url": "https://api.adoptium.net/v3/binary/latest/11/ga/windows/x64/jdk/hotspot/normal/eclipse",
+      "sha256": "e4018284a707cbf7b76ac0daaaa8cfad256fb3282a4b0c1d8b2da2e8f3d14fcb",
+      "size": 199546220
+    },
+    "java-25": {
+      "url": "https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse",
+      "sha256": "849d380ab0a64d9098e7d3a2de28beb73841c3b255c8284f019ccd8748c5eb5b",
+      "size": 141295462
+    },
+    "vcredist-vc11-x86": {
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe",
+      "sha256": "b924ad8062eaf4e70437c8be50fa612162795ff0839479546ce907ffa8d6e386",
+      "size": 6554576
+    },
+    "vcredist-vc11-x64": {
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe",
+      "sha256": "681be3e5ba9fd3da02c09d7e565adfa078640ed66a0d58583efad2c1e3cc4064",
+      "size": 7186992
+    },
+    "php-5.2.17": {
+      "url": "https://windows.php.net/downloads/releases/archives/php-5.2.17-nts-Win32-VC6-x86.zip",
+      "sha256": "c20433d1fbf7d2bcabe591757b8dcdb00a7477f191e091d95d4f774a601d790b",
+      "size": 10455037
+    },
+    "php-5.4.45": {
+      "url": "https://windows.php.net/downloads/releases/archives/php-5.4.45-nts-Win32-VC9-x86.zip",
+      "sha256": "63da6fd7c73c25eef1baec7099c3de348390671f9b2e61b74a8ab300fa4eab92",
+      "size": 17120046
+    },
+    "vcredist-vc9-x86": {
+      "url": "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe",
+      "sha256": "8742bcbf24ef328a72d2a27b693cc7071e38d3bb4b9b44dec42aa3d2c8d61d92",
+      "size": 4483040
+    },
+    "vcredist-x64": {
+      "url": "https://aka.ms/vs/18/release/vc_redist.x64.exe",
+      "sha256": "7aca0477c32519e54d888102ecf02495c8c05f83d61858a73bf75958ddc29835",
+      "size": 18863152
+    },
+    "vcredist-x86": {
+      "url": "https://aka.ms/vs/18/release/vc_redist.x86.exe",
+      "sha256": "067b997e8e2d444eda6f5adce816fcab23154192c4c04f8eebb24b01a757f4bf",
+      "size": 6917368
+    }
+  }
+}
