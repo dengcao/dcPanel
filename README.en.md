@@ -62,7 +62,7 @@ All of them are official Windows builds, 46 components in total.
 
 ### Option 1: portable build (recommended)
 
-1. Download the `dcPanel-win32-x64` archive and extract it anywhere (a path without spaces is preferable)
+1. Download the `dcPanel-win32-x64` archive and extract it anywhere (a path without spaces is preferable).Download:https://github.com/dengcao/dcPanel/releases
 2. Double-click `dcPanel.exe`
 3. The configuration is generated on first start; for phpMyAdmin click **Start all** on the Database page
 
