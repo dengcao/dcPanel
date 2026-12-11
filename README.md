@@ -64,9 +64,11 @@ Windows 构建组合起来，配一个自研的本地面板。所有组件均从
 
 1. 下载 `dcPanel-win32-x64` 压缩包，解压到任意目录（建议路径不含空格）。
 
-下载地址：https://github.com/dengcao/dcPanel/releases/download/v1.0.0/dcPanel-win32-x64.7z
+下载地址1：https://github.com/dengcao/dcPanel/releases/download/v1.0.0/dcPanel-win32-x64.7z
 
 下载地址2：https://pan.baidu.com/s/1rWbRIMrjHcBCScgid47vsA?pwd=skcf    提取码: skcf
+
+下载地址3：https://115cdn.com/s/swllrqi3npn?password=j992&#dcPanel-win32-x64.7z    访问码：j992
 
 2. 双击 `dcPanel.exe`
 3. 首次启动会自动生成配置；需要 phpMyAdmin 时在「数据库」页点「一键启动」
